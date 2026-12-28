@@ -17,12 +17,14 @@ My experience includes healthcare IT, staff onboarding, hardware and software tr
 
 ### High-school project archive
 
-These repositories started as high-school learning projects in 2020–2022. They show the foundations I built before moving into professional IT operations. Selected exercises are being revisited in December 2026 with cleaner code and more accessible interfaces; the original commit history remains intact.
+These repositories started as high-school learning projects in 2020–2022. They show the foundations I built before moving into professional IT operations. Three web exercises were refreshed in December 2026 with cleaner code and more accessible interfaces; the original commit history remains intact. The demos are learning projects, not client work.
 
-- [JQuery-Gameboard](https://github.com/Lixx1423/JQuery-Gameboard) — interactive sports scorecard and menu behavior.
-- [JqueryWeb-Safe-Font-Preview](https://github.com/Lixx1423/JqueryWeb-Safe-Font-Preview) — live font and styling preview.
-- [Java-Magic--Ball](https://github.com/Lixx1423/Java-Magic--Ball) — browser-based JavaScript interaction exercise.
-- [MoneyMaker](https://github.com/Lixx1423/MoneyMaker) — C# console coin breakdown exercise.
+| Project | Explore |
+|:---|:---|
+| **GameBoard** — interactive sports scorecard with fixed demo data | [Live demo](https://lixx1423.github.io/JQuery-Gameboard/) · [Source](https://github.com/Lixx1423/JQuery-Gameboard) |
+| **Type Studio** — live font family, size and weight preview | [Live demo](https://lixx1423.github.io/JqueryWeb-Safe-Font-Preview/) · [Source](https://github.com/Lixx1423/JqueryWeb-Safe-Font-Preview) |
+| **Magic Eight Ball** — eleven random replies, just for fun | [Live demo](https://lixx1423.github.io/Java-Magic--Ball/) · [Source](https://github.com/Lixx1423/Java-Magic--Ball) |
+| **MoneyMaker** — original C# console coin breakdown | [Source & run guide](https://github.com/Lixx1423/MoneyMaker) |
 
 ### Let's work
 
