@@ -5,7 +5,7 @@
   <rect x="1" y="1" width="998" height="328" rx="17" fill="none" stroke="#184044" stroke-width="2"/>
   <text x="60" y="75" fill="#29c3b0" font-family="monospace" font-size="27" font-weight="700" letter-spacing="4">NOCTBYTE</text>
   <text x="57" y="157" fill="#e9efed" font-family="Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.5">CHARLES KOHN</text>
-  <path d="M60 186H620" fill="none" stroke="#184044" stroke-width="2"/>
+  
   <path d="M60 186H152" fill="none" stroke="#29c3b0" stroke-width="3"/>
   <text x="60" y="237" fill="#b4c9c7" font-family="Arial, sans-serif" font-size="26">Technology operations</text>
   <text x="60" y="272" fill="#b4c9c7" font-family="Arial, sans-serif" font-size="22">Implementation · onboarding · support</text>
@@ -15,3 +15,4 @@
     <path d="M-52 37 0 67V20L52 37v-68L0-61v54Z" fill="#087e7e"/>
   </g>
 </svg>
+
