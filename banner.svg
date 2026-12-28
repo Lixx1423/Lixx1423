@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Charles Kohn — NOCTBYTE</title><desc id="desc">Dark geometric banner with teal accents, Charles Kohn and IT operations.</desc>
+<rect width="1200" height="300" rx="20" fill="#071013"/>
+<rect x="1" y="1" width="1198" height="298" rx="19" fill="none" stroke="#184044" stroke-width="2"/>
+<path d="M42 35h64 M42 35v38 M1158 265h-64 M1158 265v-38" fill="none" stroke="#29c3b0" stroke-width="3"/>
+<path d="M870 0L1043 0 1200 157V300H1030L794 64Z" fill="#0a1c20"/>
+<g fill="none" stroke="#159d94" stroke-width="1.5" opacity=".55"><path d="M823 37l113 0 57 98-57 98H823l-57-98z"/><path d="M1020 51l100 0 50 87-50 87h-100l-50-87z"/><path d="M936 37l84 14M936 233l84-8M993 135h-27"/></g>
+<g transform="translate(1017 150)"><path d="M0-98 85-49 85 49 0 98-85 49-85-49Z" fill="none" stroke="#29c3b0" stroke-width="3"/><path d="M-52 37v-74l52 30v-54l52 30v68L0 67v-47Z" fill="#29c3b0"/><path d="M-52 37 0 67V20L52 37v-68L0-61v54Z" fill="#087e7e"/></g>
+<text x="70" y="84" fill="#29c3b0" font-family="monospace" font-size="22" font-weight="700" letter-spacing="4">NOCTBYTE / TECHNOLOGY OPERATIONS</text>
+<text x="65" y="164" fill="#e9efed" font-family="Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-2">CHARLES KOHN</text>
+<path d="M70 195h625" stroke="#184044" stroke-width="2"/><path d="M70 195h110" stroke="#29c3b0" stroke-width="4"/>
+<text x="70" y="238" fill="#b4c9c7" font-family="Arial, sans-serif" font-size="23">Implementation · onboarding · systems support</text>
+</svg>
