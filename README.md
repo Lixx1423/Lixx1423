@@ -2,7 +2,7 @@
 
 ## Fix problems. Keep what works.
 
-I'm Charles, an IT operations and technical implementation specialist. I enjoy figuring out why a system isn't working, making the next step clear, and leaving people with technology they can actually use.
+I'm Charles (Lixx), an IT operations and technical implementation specialist. I enjoy figuring out why a system isn't working, making the next step clear, and leaving people with technology they can actually use.
 
 My experience includes healthcare IT, staff onboarding, hardware and software troubleshooting, vendor coordination, equipment inventory, and supporting a new office rollout. I bring a practical software development foundation to the work.
 
@@ -15,9 +15,9 @@ My experience includes healthcare IT, staff onboarding, hardware and software tr
 | Equipment and vendor coordination | SQL · JSON · web fundamentals |
 | Documentation and clear handoffs | Practical automation and workflow design |
 
-### From the project archive
+### High-school project archive
 
-These repositories are original learning projects from 2020–2022. They show where I started with programming and user-facing tools, not production systems. I'm keeping the original history intact as I revisit and tidy them.
+These repositories started as high-school learning projects in 2020–2022. They show the foundations I built before moving into professional IT operations. Selected exercises are being revisited in December 2026 with cleaner code and more accessible interfaces; the original commit history remains intact.
 
 - [JQuery-Gameboard](https://github.com/Lixx1423/JQuery-Gameboard) — interactive sports scorecard and menu behavior.
 - [JqueryWeb-Safe-Font-Preview](https://github.com/Lixx1423/JqueryWeb-Safe-Font-Preview) — live font and styling preview.
